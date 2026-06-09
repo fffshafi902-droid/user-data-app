@@ -60,11 +60,5 @@ lib/
    ```bash
    flutter run
    ```
-
-## 🔗 GitHub Repository
-
-Check out the full source code here:
-[https://github.com/YOUR_USERNAME/faisal_api_integration_project](https://github.com/YOUR_USERNAME/faisal_api_integration_project)
-
 ---
 *Created by Faisal*
